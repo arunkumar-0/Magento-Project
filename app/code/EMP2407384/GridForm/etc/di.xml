@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+
+    <!-- Register virtual type for the form's data source -->
+    <!-- This virtual type is used in UI components to supply data to a form.
+     Instead of creating a new PHP class, I define constructor arguments like the primary field, request field, and collection directly in XML -->
+    <virtualType name="grid_form_data_source" type="EMP2407384\GridForm\Model\FormData\AddDataProvider">
+        <arguments>
+            <argument name="name" xsi:type="string">grid_form_data_source</argument>
+            <argument name="primaryFieldName" xsi:type="string">user_id</argument>
+            <argument name="requestFieldName" xsi:type="string">id</argument>
+            <argument name="collection" xsi:type="object">EMP2407384\GridForm\Model\ResourceModel\Contact\Collection</argument>
+        </arguments>
+    </virtualType>
+
+</config>

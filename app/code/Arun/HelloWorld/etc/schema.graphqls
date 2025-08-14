@@ -1,0 +1,7 @@
+type Query {
+    getdynamicMessage: MessageOutput @resolver(class: "Arun\\HelloWorld\\Model\\Resolver\\DynamicMessage")
+}
+
+type MessageOutput {
+    message: String
+}

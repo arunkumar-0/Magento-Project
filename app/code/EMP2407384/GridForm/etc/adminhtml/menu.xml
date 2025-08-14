@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">   
+    <menu>
+    <!-- request from here first calls controller & then template or ui component -->
+        <!-- Defined new parent menu item -->
+        <add id="EMP2407384_GridForm::main_menu"
+             title="Grid Form"
+             module="EMP2407384_GridForm"
+             sortOrder="10"
+             resource="EMP2407384_GridForm::main_menu"/>
+
+        <!-- Nest grid under the new parent -->
+        <add id="EMP2407384_GridForm::grid"
+             title="Demo Grid"
+             module="EMP2407384_GridForm"
+             sortOrder="20"
+             parent="EMP2407384_GridForm::main_menu"
+             action="formmodule/Grid/index"
+             resource="EMP2407384_GridForm::grid"/>
+    </menu>
+</config>

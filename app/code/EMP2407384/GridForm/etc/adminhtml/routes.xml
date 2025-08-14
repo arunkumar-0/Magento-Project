@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+        <!-- this file is used to register the module , sets versioning and routing -->
+    <router id="admin">
+        <route id="formmodule" frontName="formmodule">
+            <module name="EMP2407384_GridForm" />
+        </route>
+    </router>
+</config>

@@ -1,0 +1,357 @@
+<?xml version="1.0"?>
+<listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
+         
+ <!-- this argument contains metadata that configures the UI component -->
+    <argument name="data" xsi:type="array">
+        <item name="js_config" xsi:type="array">
+        <!--provider: Specifies the JavaScript data provider that supplies data to the grid.-->
+            <item name="provider" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item> <!--component_name.data_source_name-->
+            <item name="deps" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item>
+        </item>
+
+        <!-- matches the name of the column container that will show the spinner. -->
+        <item name="spinner" xsi:type="string">spinner_columns</item>
+       
+        <item name="buttons" xsi:type="array">
+        <item name="add" xsi:type="array">
+        <item name="name" xsi:type="string">add</item> <!-- internal class indetifier -->
+        <item name="label" xsi:type="string" translate="true">Add New User</item>
+        <item name="class" xsi:type="string">primary</item> <!-- CSS class for styling -->
+        <item name="url" xsi:type="url" path="formmodule/grid/add"/>
+        </item>
+        </item>
+    </argument>
+
+
+<!-- Add Button -->
+<!-- <listingToolbar name="listing_top">
+    <button name="add" >
+        <settings>
+            <title translate="true">Add New</title>
+            <url path="formmodule/grid/add"/>
+            <class>primary</class>
+        </settings> -->
+        <!-- <argument name="url" xsi:type="string">gridform/grid/add</argument> -->
+    <!-- </button>
+</listingToolbar> -->
+
+
+<!-- . It connects the grid to a data provider class that supplies the actual records (e.g., users, products, etc.). -->
+    <dataSource name="formmodule_grid_listing_data_source">
+        <argument name="dataProvider" xsi:type="configurableObject">
+            <argument name="class" xsi:type="string">EMP2407384\GridForm\Model\FormData\DataProvider</argument>
+              <argument name="name" xsi:type="string">formmodule_grid_listing_data_source</argument>
+              <argument name="primaryFieldName" xsi:type="string">user_id</argument>
+            <argument name="requestFieldName" xsi:type="string">id</argument><!--parameter name passed in the HTTP request, typically from the URL (like ?id=5).-->
+ 
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="component" xsi:type="string">Magento_Ui/js/grid/provider</item> <!-- component: Specifies the JavaScript component that handles the grid's data operations. -->
+                    <item name="update_url" xsi:type="url" path="mui/index/render"/>
+                    <item name="storageConfig" xsi:type="array">
+                    <item name="indexField" xsi:type="string">user_id</item>
+                    </item>
+                </item>
+            </argument>
+ 
+        </argument>
+    </dataSource>
+
+     <!-- for mass delete functionality -->
+        <massaction name="listing_massaction">
+        <action name="delete">
+            <settings>
+                <confirm>
+                <message translate="true">Are you sure you want to delete selected items?</message>
+                </confirm>
+                <url path="formmodule/grid/massDelete"/>
+                <label translate="true">Delete</label>
+                <type>delete</type>
+            </settings>
+        </action> 
+        </massaction>
+
+
+    <columns name="spinner_columns">
+
+        <selectionsColumn name="ids">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="resizeEnabled" xsi:type="boolean">false</item>
+                    <item name="resizeDefaultWidth" xsi:type="string">55</item>
+                    <item name="indexField" xsi:type="string">user_id</item>
+                </item>
+            </argument>
+        </selectionsColumn>
+ 
+        <column name="first_name">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">text</item>
+                    <item name="editor" xsi:type="array">
+                        <item name="editorType" xsi:type="string">text</item>
+                        <item name="validation" xsi:type="array">
+                            <item name="required-entry" xsi:type="boolean">true</item>
+                        </item>
+                    </item>
+                    <item name="label" xsi:type="string" translate="true">First Name</item>
+                </item>
+            </argument>
+        </column>
+ 
+        <column name="last_name">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">text</item>
+                    <item name="editor" xsi:type="array">
+                        <item name="editorType" xsi:type="string">text</item>
+                        <item name="validation" xsi:type="array">
+                            <item name="required-entry" xsi:type="boolean">true</item>
+                        </item>
+                    </item>
+                    <item name="label" xsi:type="string" translate="true">Last Name</item>
+                </item>
+            </argument>
+        </column>
+ 
+        <column name="email">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">text</item>
+                    <item name="label" xsi:type="string" translate="true">Email</item>
+                </item>
+            </argument>
+        </column>
+ 
+        <column name="dob">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">text</item>
+                    <item name="label" xsi:type="string" translate="true">Date of Birth</item>
+                </item>
+            </argument>
+        </column>
+ 
+        <column name="gender">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">select</item>
+                    <item name="label" xsi:type="string" translate="true">Gender</item>
+                </item>
+            </argument>
+        </column>
+ 
+        <column name="telephone">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="filter" xsi:type="string">text</item>
+                    <item name="label" xsi:type="string" translate="true">Telephone</item>
+                </item>
+            </argument>
+        </column>
+
+    <!-- column for edit link -->
+<column name="actions" class="EMP2407384\GridForm\Ui\Component\Listing\Column\Actions">
+<argument name="data" xsi:type="array">
+    <item name="config" xsi:type="array">
+        <item name="sortable" xsi:type="boolean">false</item>
+        <item name="filter" xsi:type="boolean">false</item>
+        <item name="label" xsi:type="string" translate="true">Actions</item>
+        <item name="indexField" xsi:type="string">user_id</item>
+        <item name="component" xsi:type="string">Magento_Ui/js/grid/columns/actions</item>
+    </item>
+</argument>
+</column>
+</columns>
+</listing>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <?xml version="1.0"?>
+<listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/ui_configuration.xsd">
+      
+        <settings>
+        <spinner>formmodule_grid_columns</spinner>
+        <dataScope>items</dataScope>
+        </settings>
+      -->
+    <!-- <listingToolbar name="listing_top">
+    <paging name="listing_paging"/>
+    </listingToolbar> -->
+    <!-- <argument name="data" xsi:type="array">
+            <item name="js_config" xsi:type="array">
+                <item name="provider" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item>
+                <item name="deps" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item>
+            </item>
+            <item name="config" xsi:type="array">
+                <item name="update_url" xsi:type="url" path="mui/index/render"/>
+                <item name="component" xsi:type="string">Magento_Ui/js/grid/provider</item>
+                <item name="storageConfig" xsi:type="array">
+                    <item name="indexField" xsi:type="string">user_id</item>
+                </item>
+            </item>
+        </argument>
+    <dataSource name="formmodule_grid_listing_data_source">
+        <argument name="dataProvider" xsi:type="configurableObject">
+        <argument name="class" xsi:type="string">EMP2407384\GridForm\Model\FormData\DataProvider</argument>
+        <argument name="name" xsi:type="string">formmodule_grid_listing_data_source</argument>
+        <argument name="primaryFieldName" xsi:type="string">user_id</argument>
+        <argument name="requestFieldName" xsi:type="string">user_id</argument>
+ config  -->
+        <!-- <argument name="data" xsi:type="array">
+            <item name="js_config" xsi:type="array">
+                <item name="provider" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item>
+                <item name="deps" xsi:type="string">formmodule_grid_listing.formmodule_grid_listing_data_source</item>
+            </item>
+            <item name="config" xsi:type="array">
+                <item name="update_url" xsi:type="url" path="mui/index/render"/>
+                <item name="component" xsi:type="string">Magento_Ui/js/grid/provider</item>
+                <item name="storageConfig" xsi:type="array">
+                    <item name="indexField" xsi:type="string">user_id</item>
+                </item>
+            </item>
+        </argument> -->
+        <!-- </argument>
+        </dataSource>
+    <columns name="formmodule_grid_columns">
+      <column name="user_id" >
+        <settings>
+            <label translate="true">User ID</label>
+            <filter>text</filter>
+        </settings>  
+       </column>
+      <column name="first_name" >
+        <settings>
+            <label translate="true">First Name</label>
+            <filter>text</filter>
+        </settings>
+       </column>
+      <column name="last_name" >
+        <settings>
+            <label translate="true">Last Name</label>
+            <filter>text</filter>
+        </settings>
+       </column>
+      <column name="email" >    
+        <settings>
+            <label translate="true">Email</label>
+            <filter>text</filter>
+        </settings>
+       </column>
+      <column name="dob" >
+        <settings>
+            <label translate="true">Date of Birth</label>
+            <filter>dateRange</filter>
+        </settings>
+       </column>
+       <column name="gender" >
+        <settings>
+            <label translate="true">Gender</label>
+            <filter>select</filter>
+            <options class="EMP2407384\GridForm\Model\Source\Gender"/>
+        </settings>
+       </column>
+      <column name="telephone" >
+        <settings>
+            <label translate="true">Telephone</label>
+            <filter>text</filter>
+        </settings>
+       </column>
+       </columns>
+       </listing> -->
+        

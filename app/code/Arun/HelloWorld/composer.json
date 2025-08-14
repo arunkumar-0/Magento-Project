@@ -1,0 +1,14 @@
+{
+    "name": "Arun/HelloWorld",
+    "description": "Demo Hello World Module",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Arun\\HelloWorld\\": ""
+        }
+    }
+}

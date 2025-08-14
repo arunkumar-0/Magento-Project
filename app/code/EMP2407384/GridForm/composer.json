@@ -1,0 +1,14 @@
+{
+    "name": "emp2407384/gridform",
+    "description": "Grid Form Module",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "EMP2407384\\GridForm\\": ""
+        }
+    }
+}

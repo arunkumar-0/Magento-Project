@@ -1,0 +1,1372 @@
+[2025-07-21T09:59:30.085715+00:00] main.INFO: 0 cron jobs were cleaned [] []
+[2025-07-21T09:59:30.158773+00:00] main.INFO: 129 cron jobs were cleaned [] []
+[2025-07-21T09:59:33.617855+00:00] main.INFO: 54 cron jobs were cleaned [] []
+[2025-07-21T09:59:33.641034+00:00] main.INFO: 9 cron jobs were cleaned [] []
+[2025-07-21T09:59:33.662835+00:00] main.INFO: 1 cron jobs were cleaned [] []
+[2025-07-21T09:59:33.696295+00:00] main.INFO: 9 cron jobs were cleaned [] []
+[2025-07-21T09:59:33.726844+00:00] main.INFO: Cron Job sync_order_payment_status is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:33.917616+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:33.937258+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:33.960800+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:34.022534+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T09:59:34.104966+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:34.127737+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:34.153517+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:34.173191+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:34.193094+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:34.210687+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:34.223173+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:34.243989+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:34.255069+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:34.276320+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:34.286437+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:34.306894+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:34.330540+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:34.345377+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:34.356051+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:34.374146+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:34.395468+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:34.410319+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:34.425192+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:34.436725+00:00] main.INFO: Cron Job consumers_runner is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:34.815908+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:34.827078+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:34.848091+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:34.867940+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:34.882613+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:34.899798+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:34.916347+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:34.930626+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:34.948604+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:35.059578+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is run [] []
+[2025-07-21T09:59:35.067778+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is successfully finished. Statistics: {"sum":0.0087058544158936,"count":1,"realmem":0,"emalloc":167384,"realmem_start":199753728,"emalloc_start":186683336} [] []
+[2025-07-21T09:59:35.099829+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:35.115152+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:35.129411+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:35.143641+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:35.158077+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:35.180760+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:35.199341+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:35.216596+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:35.230217+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:35.263842+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is run [] []
+[2025-07-21T09:59:35.264824+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is successfully finished. Statistics: {"sum":0.00095200538635254,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186857760} [] []
+[2025-07-21T09:59:35.302632+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:35.329913+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:35.356251+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:35.375199+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:35.397233+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:35.421564+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:35.441679+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:35.466515+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:35.483270+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:35.525488+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is run [] []
+[2025-07-21T09:59:35.525987+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is successfully finished. Statistics: {"sum":0.00045919418334961,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186865536} [] []
+[2025-07-21T09:59:35.560201+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:35.583291+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:35.596904+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:35.617246+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:35.631363+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:35.646810+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:35.660203+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:35.672801+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:35.698001+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:35.735476+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is run [] []
+[2025-07-21T09:59:35.736154+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is successfully finished. Statistics: {"sum":0.00080299377441406,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186873200} [] []
+[2025-07-21T09:59:35.774005+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:35.784054+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:35.808573+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:35.827315+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:35.846064+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:35.863830+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:35.891218+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:35.924329+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:35.956483+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:35.960077+00:00] main.INFO: Cron Job consumers_runner is run [] []
+[2025-07-21T09:59:36.030619+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is run [] []
+[2025-07-21T09:59:36.031507+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is successfully finished. Statistics: {"sum":0.00095891952514648,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186880976} [] []
+[2025-07-21T09:59:36.073313+00:00] main.INFO: Cron Job consumers_runner is successfully finished. Statistics: {"sum":0.1137478351593,"count":1,"realmem":0,"emalloc":120400,"realmem_start":199753728,"emalloc_start":191576224} [] []
+[2025-07-21T09:59:36.084876+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:36.103606+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:36.116189+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:36.137229+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:36.156434+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:36.183001+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:36.197809+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:36.215230+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:36.226311+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:36.252721+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is run [] []
+[2025-07-21T09:59:36.253262+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is successfully finished. Statistics: {"sum":0.00054478645324707,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186888640} [] []
+[2025-07-21T09:59:36.660835+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:36.672385+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:36.681241+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:36.693301+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:36.707551+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:36.718784+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:36.736029+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:36.747319+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:36.760267+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:36.771687+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:36.780030+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:36.793714+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:36.805422+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:36.815065+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:36.827275+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:36.841923+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:36.854650+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:36.871190+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:36.885791+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:36.897460+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:36.914918+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:36.932081+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:36.947852+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:36.966281+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:36.983641+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:36.993994+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.003154+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.012866+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.026443+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.041519+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.052441+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.062757+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.074691+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.086684+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.097418+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.108262+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.119604+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.130295+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.143076+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.150871+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.162184+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.172814+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.183097+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.190745+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.200366+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.210084+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.219934+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.230097+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.239215+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.251031+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.257967+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.271142+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.281564+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.291183+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.299248+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.311935+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.320006+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.330019+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.341533+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.349648+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.361171+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.372051+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.381923+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.391802+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.402637+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.419360+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.436164+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.449596+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.471836+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.486167+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.496193+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.508605+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.522515+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.532255+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.543169+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.551741+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.562925+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.574267+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.581384+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.593422+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.600337+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.607936+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.614388+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.622692+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.631396+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.651714+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.662442+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.671887+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.680710+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.693135+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.703258+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.713091+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.722815+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.733775+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.747523+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.763803+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.776713+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.791050+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.801139+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.813684+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.824213+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.833067+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:37.843600+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:37.855759+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:37.865109+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:37.875224+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:37.887822+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:37.903788+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:37.916470+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:37.938270+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:37.954999+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:37.969309+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:37.989004+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:38.001822+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.013975+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:38.031821+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:38.043911+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:38.055139+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:38.064951+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:38.075426+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:38.083843+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:38.092534+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:38.104493+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:38.116607+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.130100+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:38.142246+00:00] main.INFO: Cron Job captcha_delete_old_attempts is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.153475+00:00] main.INFO: Cron Job captcha_delete_expired_images is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.163260+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:38.172092+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.183238+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:38.196104+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:38.210860+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:38.224793+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:38.239246+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:38.252456+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:38.273066+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:38.286568+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:38.299550+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:38.310064+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.321105+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:38.330861+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:38.339264+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:38.347062+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:38.354730+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:29:00 [] []
+[2025-07-21T09:59:38.365905+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.376047+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:38.382903+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:38.391974+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:38.403295+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:38.418396+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:38.438350+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:38.454772+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:38.477454+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:38.494304+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:38.508176+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:38.529032+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:38.546269+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:38.560913+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:38.577533+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:38.597534+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:38.613508+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:38.631207+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:38.647431+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:38.662870+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:38.677136+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:38.696026+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:38.711580+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:38.729062+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:38.744427+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:38.757679+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:38.775586+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:38.789605+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:38.803861+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:38.817549+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:38.835776+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:38.851657+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:38.866575+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:38.878785+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:38.894138+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:38.912818+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:38.939847+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:38.960964+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:38.983972+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:38.996882+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.034174+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.077756+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.133328+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.158804+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.170229+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.181344+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.197603+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.213220+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.228545+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.244175+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.258873+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.276104+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.289693+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.303810+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.320210+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.333422+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.349924+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.363462+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.376040+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.387418+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.400451+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.410121+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.418806+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.428879+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.438901+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.450779+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.464304+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.478077+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.489523+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.500396+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.509503+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.518158+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.528463+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.538767+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.548228+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.558740+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.566509+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.573758+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.585608+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.600112+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.610146+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.621043+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.632311+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.643143+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.653519+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.665562+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.675752+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.686793+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.698591+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.707013+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.715128+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.727836+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.746416+00:00] main.INFO: Cron Job captcha_delete_expired_images is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.761497+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.777026+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.789575+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.806667+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.819039+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.833520+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.847458+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.857110+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.868947+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.878782+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.891744+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.904013+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.914419+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:39.926263+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:39.939228+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:39.953489+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:39.964500+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:39.975373+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:39.985675+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:39.995012+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.002032+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.014964+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.027376+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.041138+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.052773+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.061819+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.074819+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.092319+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.106530+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.120296+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.134544+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.147026+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.170843+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.181090+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v6/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":199753728,"emalloc_start":185842376} [] []
+[2025-07-21T09:59:40.182849+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v6/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T09:59:40.185126+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.192235+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.202189+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:40.208992+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.225646+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:40.231506+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.242487+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:40.248821+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.265922+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.277788+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-07-21T09:59:40.285063+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.300500+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.314460+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.325940+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.338435+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.349569+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.360729+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.372860+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:30:00 [] []
+[2025-07-21T09:59:40.380776+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:31:00 [] []
+[2025-07-21T09:59:40.393914+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:32:00 [] []
+[2025-07-21T09:59:40.408278+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:33:00 [] []
+[2025-07-21T09:59:40.422020+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:34:00 [] []
+[2025-07-21T09:59:40.434141+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:35:00 [] []
+[2025-07-21T09:59:40.443647+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:36:00 [] []
+[2025-07-21T09:59:40.453669+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:37:00 [] []
+[2025-07-21T09:59:40.464235+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:38:00 [] []
+[2025-07-21T09:59:40.476721+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":0.19879603385925,"count":1,"realmem":2097152,"emalloc":1942784,"realmem_start":206045184,"emalloc_start":204387976} [] []
+[2025-07-21T09:59:40.483568+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:39:00 [] []
+[2025-07-21T09:59:40.497480+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:40:00 [] []
+[2025-07-21T09:59:40.514369+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:41:00 [] []
+[2025-07-21T09:59:40.527656+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:42:00 [] []
+[2025-07-21T09:59:40.544057+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:43:00 [] []
+[2025-07-21T09:59:40.555247+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:44:00 [] []
+[2025-07-21T09:59:40.567281+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:45:00 [] []
+[2025-07-21T09:59:40.580669+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:46:00 [] []
+[2025-07-21T09:59:40.593103+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:47:00 [] []
+[2025-07-21T09:59:40.604196+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 06:48:00 [] []
+[2025-07-21T09:59:40.630459+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is run [] []
+[2025-07-21T09:59:40.637839+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is successfully finished. Statistics: {"sum":0.0077109336853027,"count":1,"realmem":0,"emalloc":8528,"realmem_start":191365120,"emalloc_start":174203288} [] []
+[2025-07-21T09:59:40.673551+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is run [] []
+[2025-07-21T09:59:40.820205+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is successfully finished. Statistics: {"sum":0.14658904075623,"count":1,"realmem":0,"emalloc":7028048,"realmem_start":191365120,"emalloc_start":174302136} [] []
+[2025-07-21T09:59:40.861462+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is run [] []
+[2025-07-21T09:59:40.867195+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is successfully finished. Statistics: {"sum":0.0056099891662598,"count":1,"realmem":0,"emalloc":1448,"realmem_start":191365120,"emalloc_start":181354336} [] []
+[2025-07-21T09:59:40.936085+00:00] main.INFO: Cron Job sales_grid_order_async_insert is run [] []
+[2025-07-21T09:59:40.936911+00:00] main.INFO: Cron Job sales_grid_order_async_insert is successfully finished. Statistics: {"sum":0.00076389312744141,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":181523680} [] []
+[2025-07-21T09:59:40.970171+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is run [] []
+[2025-07-21T09:59:40.970880+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is successfully finished. Statistics: {"sum":0.0007021427154541,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":181528176} [] []
+[2025-07-21T09:59:41.005999+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is run [] []
+[2025-07-21T09:59:41.006673+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is successfully finished. Statistics: {"sum":0.00060296058654785,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":181531824} [] []
+[2025-07-21T09:59:41.065170+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is run [] []
+[2025-07-21T09:59:41.065873+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is successfully finished. Statistics: {"sum":0.00078201293945312,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":181535600} [] []
+[2025-07-21T09:59:41.214813+00:00] main.INFO: Cron Job sales_send_order_emails is run [] []
+[2025-07-21T09:59:41.215360+00:00] main.INFO: Cron Job sales_send_order_emails is successfully finished. Statistics: {"sum":0.00056219100952148,"count":1,"realmem":0,"emalloc":1040,"realmem_start":191365120,"emalloc_start":183546392} [] []
+[2025-07-21T09:59:41.280468+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is run [] []
+[2025-07-21T09:59:41.280875+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is successfully finished. Statistics: {"sum":0.00038790702819824,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":183902704} [] []
+[2025-07-21T09:59:41.332989+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is run [] []
+[2025-07-21T09:59:41.333972+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is successfully finished. Statistics: {"sum":0.00086498260498047,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":184185136} [] []
+[2025-07-21T09:59:41.403925+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is run [] []
+[2025-07-21T09:59:41.404600+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is successfully finished. Statistics: {"sum":0.00067520141601562,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":184503392} [] []
+[2025-07-21T09:59:41.465369+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is run [] []
+[2025-07-21T09:59:41.466732+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is successfully finished. Statistics: {"sum":0.0013101100921631,"count":1,"realmem":0,"emalloc":1072,"realmem_start":191365120,"emalloc_start":184512024} [] []
+[2025-07-21T09:59:41.537899+00:00] main.INFO: Cron Job bulk_cleanup is run [] []
+[2025-07-21T09:59:41.544103+00:00] main.INFO: Cron Job bulk_cleanup is successfully finished. Statistics: {"sum":0.0061008930206299,"count":1,"realmem":0,"emalloc":1608,"realmem_start":191365120,"emalloc_start":184518016} [] []
+[2025-07-21T09:59:41.701254+00:00] main.INFO: Cron Job arun_helloworld_cronjob is run [] []
+[2025-07-21T09:59:41.705485+00:00] main.INFO: Cron Job arun_helloworld_cronjob is successfully finished. Statistics: {"sum":0.004180908203125,"count":1,"realmem":0,"emalloc":12840,"realmem_start":191365120,"emalloc_start":184522112} [] []
+[2025-07-21T10:00:37.186298+00:00] main.INFO: Cron Job security_deactivate_expired_users is run [] []
+[2025-07-21T10:00:37.202410+00:00] main.INFO: Cron Job security_deactivate_expired_users is successfully finished. Statistics: {"sum":0.016578912734985,"count":1,"realmem":0,"emalloc":79288,"realmem_start":199753728,"emalloc_start":186737456} [] []
+[2025-07-21T10:00:37.246428+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is run [] []
+[2025-07-21T10:00:37.248693+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is successfully finished. Statistics: {"sum":0.0022192001342773,"count":1,"realmem":0,"emalloc":1448,"realmem_start":199753728,"emalloc_start":186840576} [] []
+[2025-07-21T10:00:37.300350+00:00] main.INFO: Cron Job expired_tokens_cleanup is run [] []
+[2025-07-21T10:00:37.311704+00:00] main.INFO: Cron Job expired_tokens_cleanup is successfully finished. Statistics: {"sum":0.011198997497559,"count":1,"realmem":0,"emalloc":2856,"realmem_start":199753728,"emalloc_start":186889328} [] []
+[2025-07-21T10:00:37.372174+00:00] main.INFO: Cron Job catalog_index_refresh_price is run [] []
+[2025-07-21T10:00:37.375909+00:00] main.INFO: Cron Job catalog_index_refresh_price is successfully finished. Statistics: {"sum":0.003648042678833,"count":1,"realmem":0,"emalloc":379856,"realmem_start":199753728,"emalloc_start":186917744} [] []
+[2025-07-21T10:00:37.469435+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is run [] []
+[2025-07-21T10:00:37.703023+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is successfully finished. Statistics: {"sum":0.23361492156982,"count":1,"realmem":0,"emalloc":6463528,"realmem_start":199753728,"emalloc_start":187386656} [] []
+[2025-07-21T10:00:37.756005+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is run [] []
+[2025-07-21T10:00:37.759002+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is successfully finished. Statistics: {"sum":0.002830982208252,"count":1,"realmem":0,"emalloc":1512,"realmem_start":199753728,"emalloc_start":193874336} [] []
+[2025-07-21T10:00:37.805164+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is run [] []
+[2025-07-21T10:00:37.808894+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is successfully finished. Statistics: {"sum":0.0036919116973877,"count":1,"realmem":0,"emalloc":21104,"realmem_start":199753728,"emalloc_start":193912160} [] []
+[2025-07-21T10:00:37.925307+00:00] main.INFO: Cron Job sales_clean_orders is run [] []
+[2025-07-21T10:00:37.945296+00:00] main.INFO: Cron Job sales_clean_orders is successfully finished. Statistics: {"sum":0.020053148269653,"count":1,"realmem":0,"emalloc":788696,"realmem_start":199753728,"emalloc_start":195433728} [] []
+[2025-07-21T10:00:37.988960+00:00] main.INFO: Cron Job sales_grid_order_async_insert is run [] []
+[2025-07-21T10:00:37.989711+00:00] main.INFO: Cron Job sales_grid_order_async_insert is successfully finished. Statistics: {"sum":0.00072193145751953,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196324440} [] []
+[2025-07-21T10:00:38.030829+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is run [] []
+[2025-07-21T10:00:38.031483+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is successfully finished. Statistics: {"sum":0.00062799453735352,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196329256} [] []
+[2025-07-21T10:00:38.072118+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is run [] []
+[2025-07-21T10:00:38.072842+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is successfully finished. Statistics: {"sum":0.00069808959960938,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196332904} [] []
+[2025-07-21T10:00:38.119136+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is run [] []
+[2025-07-21T10:00:38.119655+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is successfully finished. Statistics: {"sum":0.00050210952758789,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196336680} [] []
+[2025-07-21T10:00:38.157547+00:00] main.INFO: Cron Job sales_send_order_emails is run [] []
+[2025-07-21T10:00:38.158343+00:00] main.INFO: Cron Job sales_send_order_emails is successfully finished. Statistics: {"sum":0.0007779598236084,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196401960} [] []
+[2025-07-21T10:00:38.212131+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is run [] []
+[2025-07-21T10:00:38.212742+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is successfully finished. Statistics: {"sum":0.00060892105102539,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196823800} [] []
+[2025-07-21T10:00:38.257794+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is run [] []
+[2025-07-21T10:00:38.258428+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is successfully finished. Statistics: {"sum":0.00062799453735352,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":197105864} [] []
+[2025-07-21T10:00:38.309603+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is run [] []
+[2025-07-21T10:00:38.310138+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is successfully finished. Statistics: {"sum":0.00052189826965332,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":197424120} [] []
+[2025-07-21T10:00:38.377291+00:00] main.INFO: Cron Job analytics_subscribe is run [] []
+[2025-07-21T10:00:39.810660+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is run [] []
+[2025-07-21T10:00:39.814828+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is successfully finished. Statistics: {"sum":0.0051908493041992,"count":1,"realmem":0,"emalloc":172912,"realmem_start":199753728,"emalloc_start":186595008} [] []
+[2025-07-21T10:00:39.875321+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is run [] []
+[2025-07-21T10:00:39.876060+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is successfully finished. Statistics: {"sum":0.00081610679626465,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186768696} [] []
+[2025-07-21T10:00:39.891858+00:00] main.INFO: Cron Job sync_order_payment_status is run [] []
+[2025-07-21T10:00:39.892562+00:00] main.INFO: Cron Job sync_order_payment_status is successfully finished. Statistics: {"sum":0.0015730857849121,"count":1,"realmem":0,"emalloc":13680,"realmem_start":199753728,"emalloc_start":187109960} [] []
+[2025-07-21T10:00:39.922929+00:00] main.INFO: Cron Job consumers_runner is run [] []
+[2025-07-21T10:00:39.936626+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is run [] []
+[2025-07-21T10:00:39.937556+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is successfully finished. Statistics: {"sum":0.00083184242248535,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186770208} [] []
+[2025-07-21T10:00:39.968090+00:00] main.INFO: Cron Job consumers_runner is successfully finished. Statistics: {"sum":0.046087026596069,"count":1,"realmem":0,"emalloc":191792,"realmem_start":199753728,"emalloc_start":186119992} [] []
+[2025-07-21T10:00:39.969817+00:00] main.INFO: Cron Job indexer_clean_all_changelogs is run [] []
+[2025-07-21T10:00:39.996543+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is run [] []
+[2025-07-21T10:00:39.997525+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is successfully finished. Statistics: {"sum":0.0010941028594971,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186771608} [] []
+[2025-07-21T10:00:40.014890+00:00] main.INFO: Cron Job indexer_clean_all_changelogs is successfully finished. Statistics: {"sum":0.046149015426636,"count":1,"realmem":0,"emalloc":1033368,"realmem_start":199753728,"emalloc_start":185762048} [] []
+[2025-07-21T10:00:40.039516+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is run [] []
+[2025-07-21T10:00:40.040133+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is successfully finished. Statistics: {"sum":0.00063490867614746,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186773120} [] []
+[2025-07-21T10:00:40.060476+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T10:00:40.082978+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is run [] []
+[2025-07-21T10:00:40.083775+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is successfully finished. Statistics: {"sum":0.00082302093505859,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186774520} [] []
+[2025-07-21T10:00:40.753792+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":199753728,"emalloc_start":186797520} [] []
+[2025-07-21T10:00:40.755124+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T10:00:40.797234+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-07-21T10:00:40.902118+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":0.10489010810852,"count":1,"realmem":2097152,"emalloc":2938960,"realmem_start":201850880,"emalloc_start":199233744} [] []
+[2025-07-21T10:00:41.403575+00:00] main.INFO: Cron Job analytics_subscribe is successfully finished. Statistics: {"sum":3.0262069702148,"count":1,"realmem":4194304,"emalloc":2946712,"realmem_start":199753728,"emalloc_start":197390864} [] []
+[2025-07-21T10:00:41.440389+00:00] main.INFO: Cron Job newsletter_send_all is run [] []
+[2025-07-21T10:00:41.807414+00:00] main.INFO: Cron Job newsletter_send_all is successfully finished. Statistics: {"sum":0.36695504188538,"count":1,"realmem":0,"emalloc":513104,"realmem_start":203948032,"emalloc_start":200344912} [] []
+[2025-07-21T10:00:41.865832+00:00] main.INFO: Cron Job captcha_delete_old_attempts is run [] []
+[2025-07-21T10:00:41.884939+00:00] main.INFO: Cron Job captcha_delete_old_attempts is successfully finished. Statistics: {"sum":0.019041776657104,"count":1,"realmem":0,"emalloc":23392,"realmem_start":203948032,"emalloc_start":200862984} [] []
+[2025-07-21T10:00:41.938034+00:00] main.INFO: Cron Job captcha_delete_expired_images is run [] []
+[2025-07-21T10:00:41.956849+00:00] main.INFO: Cron Job captcha_delete_expired_images is successfully finished. Statistics: {"sum":0.018687009811401,"count":1,"realmem":0,"emalloc":268016,"realmem_start":203948032,"emalloc_start":200916136} [] []
+[2025-07-21T10:00:42.015775+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is run [] []
+[2025-07-21T10:00:42.016661+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is successfully finished. Statistics: {"sum":0.00087904930114746,"count":1,"realmem":0,"emalloc":1072,"realmem_start":203948032,"emalloc_start":201219632} [] []
+[2025-07-21T10:00:42.072576+00:00] main.INFO: Cron Job messagequeue_clean_outdated_locks is run [] []
+[2025-07-21T10:00:42.078310+00:00] main.INFO: Cron Job messagequeue_clean_outdated_locks is successfully finished. Statistics: {"sum":0.0056488513946533,"count":1,"realmem":0,"emalloc":1448,"realmem_start":203948032,"emalloc_start":201237880} [] []
+[2025-07-21T10:00:42.245519+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is run [] []
+[2025-07-21T10:00:42.246095+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is successfully finished. Statistics: {"sum":0.00055313110351562,"count":1,"realmem":0,"emalloc":1008,"realmem_start":206045184,"emalloc_start":202203240} [] []
+[2025-07-21T10:00:42.305454+00:00] main.INFO: Cron Job bulk_cleanup is run [] []
+[2025-07-21T10:00:42.308846+00:00] main.INFO: Cron Job bulk_cleanup is successfully finished. Statistics: {"sum":0.0033299922943115,"count":1,"realmem":0,"emalloc":1608,"realmem_start":206045184,"emalloc_start":202209584} [] []
+[2025-07-21T10:00:42.365231+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is run [] []
+[2025-07-21T10:00:42.371235+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is successfully finished. Statistics: {"sum":0.0058889389038086,"count":1,"realmem":0,"emalloc":11848,"realmem_start":206045184,"emalloc_start":202225000} [] []
+[2025-07-21T10:00:42.429932+00:00] main.INFO: Cron Job arun_helloworld_cronjob is run [] []
+[2025-07-21T10:00:42.431143+00:00] main.INFO: Cron Job arun_helloworld_cronjob is successfully finished. Statistics: {"sum":0.0011820793151855,"count":1,"realmem":0,"emalloc":1072,"realmem_start":206045184,"emalloc_start":202239304} [] []
+[2025-07-21T10:02:20.289951+00:00] main.INFO: 0 cron jobs were cleaned [] []
+[2025-07-21T10:02:21.009994+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is run [] []
+[2025-07-21T10:02:21.013540+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is successfully finished. Statistics: {"sum":0.0037610530853271,"count":1,"realmem":0,"emalloc":8480,"realmem_start":201850880,"emalloc_start":181966736} [] []
+[2025-07-21T10:02:21.047692+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is run [] []
+[2025-07-21T10:02:21.164066+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is successfully finished. Statistics: {"sum":0.11628103256226,"count":1,"realmem":0,"emalloc":6798088,"realmem_start":201850880,"emalloc_start":182066176} [] []
+[2025-07-21T10:02:21.200780+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is run [] []
+[2025-07-21T10:02:21.204008+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is successfully finished. Statistics: {"sum":0.0031790733337402,"count":1,"realmem":0,"emalloc":1448,"realmem_start":201850880,"emalloc_start":188888416} [] []
+[2025-07-21T10:02:21.241559+00:00] main.INFO: Cron Job sales_grid_order_async_insert is run [] []
+[2025-07-21T10:02:21.242660+00:00] main.INFO: Cron Job sales_grid_order_async_insert is successfully finished. Statistics: {"sum":0.0010490417480469,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189057720} [] []
+[2025-07-21T10:02:21.287432+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is run [] []
+[2025-07-21T10:02:21.288194+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is successfully finished. Statistics: {"sum":0.00071811676025391,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189062216} [] []
+[2025-07-21T10:02:21.341194+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is run [] []
+[2025-07-21T10:02:21.342158+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is successfully finished. Statistics: {"sum":0.00077486038208008,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189065864} [] []
+[2025-07-21T10:02:21.381096+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is run [] []
+[2025-07-21T10:02:21.381651+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is successfully finished. Statistics: {"sum":0.00056290626525879,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189069640} [] []
+[2025-07-21T10:02:21.488059+00:00] main.INFO: Cron Job sales_send_order_emails is run [] []
+[2025-07-21T10:02:21.488635+00:00] main.INFO: Cron Job sales_send_order_emails is successfully finished. Statistics: {"sum":0.0005490779876709,"count":1,"realmem":0,"emalloc":1040,"realmem_start":201850880,"emalloc_start":190570448} [] []
+[2025-07-21T10:02:21.604665+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is run [] []
+[2025-07-21T10:02:21.605537+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is successfully finished. Statistics: {"sum":0.00072407722473145,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":190992296} [] []
+[2025-07-21T10:02:21.676380+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is run [] []
+[2025-07-21T10:02:21.676945+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is successfully finished. Statistics: {"sum":0.00053787231445312,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191274728} [] []
+[2025-07-21T10:02:21.732646+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is run [] []
+[2025-07-21T10:02:21.733138+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is successfully finished. Statistics: {"sum":0.00048017501831055,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191592984} [] []
+[2025-07-21T10:02:21.774230+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is run [] []
+[2025-07-21T10:02:21.774728+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is successfully finished. Statistics: {"sum":0.0004730224609375,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191601616} [] []
+[2025-07-21T10:02:21.836026+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is run [] []
+[2025-07-21T10:02:21.836435+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is successfully finished. Statistics: {"sum":0.00040102005004883,"count":1,"realmem":0,"emalloc":1008,"realmem_start":201850880,"emalloc_start":192566088} [] []
+[2025-07-21T10:02:21.837896+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T10:02:21.874410+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is run [] []
+[2025-07-21T10:02:21.877839+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is successfully finished. Statistics: {"sum":0.004101037979126,"count":1,"realmem":0,"emalloc":172912,"realmem_start":199753728,"emalloc_start":186613584} [] []
+[2025-07-21T10:02:21.878047+00:00] main.INFO: Cron Job bulk_cleanup is run [] []
+[2025-07-21T10:02:21.879852+00:00] main.INFO: Cron Job bulk_cleanup is successfully finished. Statistics: {"sum":0.0016520023345947,"count":1,"realmem":0,"emalloc":1608,"realmem_start":201850880,"emalloc_start":192572432} [] []
+[2025-07-21T10:02:21.913477+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is run [] []
+[2025-07-21T10:02:21.914710+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is successfully finished. Statistics: {"sum":0.0012259483337402,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186787272} [] []
+[2025-07-21T10:02:21.917313+00:00] main.INFO: Cron Job arun_helloworld_cronjob is run [] []
+[2025-07-21T10:02:21.918293+00:00] main.INFO: Cron Job arun_helloworld_cronjob is successfully finished. Statistics: {"sum":0.00096821784973145,"count":1,"realmem":0,"emalloc":12840,"realmem_start":201850880,"emalloc_start":192576952} [] []
+[2025-07-21T10:02:21.962430+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is run [] []
+[2025-07-21T10:02:21.962935+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is successfully finished. Statistics: {"sum":0.00049686431884766,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186788784} [] []
+[2025-07-21T10:02:22.004110+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is run [] []
+[2025-07-21T10:02:22.004565+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is successfully finished. Statistics: {"sum":0.00044417381286621,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186790184} [] []
+[2025-07-21T10:02:22.035945+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is run [] []
+[2025-07-21T10:02:22.036526+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is successfully finished. Statistics: {"sum":0.00057315826416016,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186791696} [] []
+[2025-07-21T10:02:22.076706+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is run [] []
+[2025-07-21T10:02:22.077226+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is successfully finished. Statistics: {"sum":0.00051188468933105,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186793096} [] []
+[2025-07-21T10:02:22.333507+00:00] main.INFO: Cron Job consumers_runner is run [] []
+[2025-07-21T10:02:22.372434+00:00] main.INFO: Cron Job consumers_runner is successfully finished. Statistics: {"sum":0.03918194770813,"count":1,"realmem":0,"emalloc":125976,"realmem_start":199753728,"emalloc_start":191531848} [] []
+[2025-07-21T10:02:22.929533+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v3/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":199753728,"emalloc_start":185763328} [] []
+[2025-07-21T10:02:22.931311+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v3/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T10:02:22.968382+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T10:02:23.383439+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":201850880,"emalloc_start":199248080} [] []
+[2025-07-21T10:02:23.383933+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T10:02:23.398274+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-07-21T10:02:23.450873+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":0.052564144134521,"count":1,"realmem":2097152,"emalloc":2992240,"realmem_start":201850880,"emalloc_start":199253592} [] []
+[2025-07-21T10:04:04.245089+00:00] main.INFO: 0 cron jobs were cleaned [] []
+[2025-07-21T10:04:04.790415+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is run [] []
+[2025-07-21T10:04:04.793809+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is successfully finished. Statistics: {"sum":0.0038080215454102,"count":1,"realmem":0,"emalloc":8480,"realmem_start":201850880,"emalloc_start":181983472} [] []
+[2025-07-21T10:04:04.833739+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is run [] []
+[2025-07-21T10:04:05.040643+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is successfully finished. Statistics: {"sum":0.20679116249084,"count":1,"realmem":0,"emalloc":6798088,"realmem_start":201850880,"emalloc_start":182082912} [] []
+[2025-07-21T10:04:05.192700+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is run [] []
+[2025-07-21T10:04:05.197121+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is successfully finished. Statistics: {"sum":0.0043621063232422,"count":1,"realmem":0,"emalloc":1448,"realmem_start":201850880,"emalloc_start":188905152} [] []
+[2025-07-21T10:04:05.282746+00:00] main.INFO: Cron Job sales_grid_order_async_insert is run [] []
+[2025-07-21T10:04:05.283391+00:00] main.INFO: Cron Job sales_grid_order_async_insert is successfully finished. Statistics: {"sum":0.00059103965759277,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189074456} [] []
+[2025-07-21T10:04:05.328698+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is run [] []
+[2025-07-21T10:04:05.329568+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is successfully finished. Statistics: {"sum":0.00082993507385254,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189078952} [] []
+[2025-07-21T10:04:05.380117+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is run [] []
+[2025-07-21T10:04:05.381080+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is successfully finished. Statistics: {"sum":0.00093388557434082,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189082600} [] []
+[2025-07-21T10:04:05.437174+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is run [] []
+[2025-07-21T10:04:05.437892+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is successfully finished. Statistics: {"sum":0.00063705444335938,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":189086376} [] []
+[2025-07-21T10:04:05.576963+00:00] main.INFO: Cron Job sales_send_order_emails is run [] []
+[2025-07-21T10:04:05.578227+00:00] main.INFO: Cron Job sales_send_order_emails is successfully finished. Statistics: {"sum":0.0011839866638184,"count":1,"realmem":0,"emalloc":1040,"realmem_start":201850880,"emalloc_start":190587184} [] []
+[2025-07-21T10:04:05.638118+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is run [] []
+[2025-07-21T10:04:05.638790+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is successfully finished. Statistics: {"sum":0.00066900253295898,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191009032} [] []
+[2025-07-21T10:04:05.701081+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is run [] []
+[2025-07-21T10:04:05.701658+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is successfully finished. Statistics: {"sum":0.00055885314941406,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191291464} [] []
+[2025-07-21T10:04:05.763839+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is run [] []
+[2025-07-21T10:04:05.765218+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is successfully finished. Statistics: {"sum":0.0014200210571289,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191609720} [] []
+[2025-07-21T10:04:05.822457+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is run [] []
+[2025-07-21T10:04:05.823277+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is successfully finished. Statistics: {"sum":0.00070905685424805,"count":1,"realmem":0,"emalloc":1072,"realmem_start":201850880,"emalloc_start":191618352} [] []
+[2025-07-21T10:04:05.925912+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is run [] []
+[2025-07-21T10:04:05.926519+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is successfully finished. Statistics: {"sum":0.00063800811767578,"count":1,"realmem":0,"emalloc":1008,"realmem_start":201850880,"emalloc_start":192582824} [] []
+[2025-07-21T10:04:05.995643+00:00] main.INFO: Cron Job bulk_cleanup is run [] []
+[2025-07-21T10:04:06.000200+00:00] main.INFO: Cron Job bulk_cleanup is successfully finished. Statistics: {"sum":0.0042989253997803,"count":1,"realmem":0,"emalloc":1608,"realmem_start":201850880,"emalloc_start":192589168} [] []
+[2025-07-21T10:04:06.053112+00:00] main.INFO: Cron Job arun_helloworld_cronjob is run [] []
+[2025-07-21T10:04:06.055763+00:00] main.INFO: Cron Job arun_helloworld_cronjob is successfully finished. Statistics: {"sum":0.0026237964630127,"count":1,"realmem":0,"emalloc":12840,"realmem_start":201850880,"emalloc_start":192593256} [] []
+[2025-07-21T10:04:06.808304+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T10:04:06.917924+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:06.985959+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is run [] []
+[2025-07-21T10:04:06.991617+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is successfully finished. Statistics: {"sum":0.0060701370239258,"count":1,"realmem":0,"emalloc":167384,"realmem_start":199753728,"emalloc_start":186627136} [] []
+[2025-07-21T10:04:07.028012+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:07.057717+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is run [] []
+[2025-07-21T10:04:07.058383+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is successfully finished. Statistics: {"sum":0.00064682960510254,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186795992} [] []
+[2025-07-21T10:04:07.091198+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:07.121868+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is run [] []
+[2025-07-21T10:04:07.122331+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is successfully finished. Statistics: {"sum":0.00045394897460938,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186798200} [] []
+[2025-07-21T10:04:07.147128+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:07.177849+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is run [] []
+[2025-07-21T10:04:07.178607+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is successfully finished. Statistics: {"sum":0.00075221061706543,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186800296} [] []
+[2025-07-21T10:04:07.217267+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:07.258504+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is run [] []
+[2025-07-21T10:04:07.260342+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is successfully finished. Statistics: {"sum":0.001737117767334,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186802504} [] []
+[2025-07-21T10:04:07.297756+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:07.334462+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is run [] []
+[2025-07-21T10:04:07.335364+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is successfully finished. Statistics: {"sum":0.00070691108703613,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186804600} [] []
+[2025-07-21T10:04:07.705861+00:00] main.INFO: Cron Job consumers_runner is run [] []
+[2025-07-21T10:04:07.732772+00:00] main.INFO: Cron Job consumers_runner is successfully finished. Statistics: {"sum":0.027250051498413,"count":1,"realmem":0,"emalloc":125976,"realmem_start":199753728,"emalloc_start":191533064} [] []
+[2025-07-21T10:04:08.172675+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v4/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":199753728,"emalloc_start":185764552} [] []
+[2025-07-21T10:04:08.173398+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v4/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T10:04:08.206969+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-21T10:04:08.658206+00:00] main.ERROR: Cron Job indexer_reindex_all_invalid has an error: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"}. Statistics: {"sum":0,"count":1,"realmem":0,"emalloc":0,"realmem_start":201850880,"emalloc_start":199249304} [] []
+[2025-07-21T10:04:08.659955+00:00] main.CRITICAL: Elasticsearch\Common\Exceptions\BadRequest400Exception: {"error":"no handler found for uri [/magento2_product_1_v2/document/_mapping?include_type_name=true] and method [PUT]"} in /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php:693
+Stack trace:
+#0 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(333): Elasticsearch\Connections\Connection->process4xxError()
+#1 /var/www/magento2/vendor/react/promise/src/Internal/FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#2 /var/www/magento2/vendor/ezimuel/ringphp/src/Future/CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then()
+#3 /var/www/magento2/vendor/ezimuel/ringphp/src/Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then()
+#4 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(264): GuzzleHttp\Ring\Core::proxy()
+#5 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Connections/Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}()
+#6 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Transport.php(109): Elasticsearch\Connections\Connection->performRequest()
+#7 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/AbstractNamespace.php(58): Elasticsearch\Transport->performRequest()
+#8 /var/www/magento2/vendor/elasticsearch/elasticsearch/src/Elasticsearch/Namespaces/IndicesNamespace.php(1049): Elasticsearch\Namespaces\AbstractNamespace->performRequest()
+#9 /var/www/magento2/vendor/magento/module-elasticsearch-7/Model/Client/Elasticsearch.php(329): Elasticsearch\Namespaces\IndicesNamespace->putMapping()
+#10 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(632): Magento\Elasticsearch7\Model\Client\Elasticsearch->addFieldsMapping()
+#11 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Adapter/Elasticsearch.php(364): Magento\Elasticsearch\Model\Adapter\Elasticsearch->prepareIndex()
+#12 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexStructure.php(45): Magento\Elasticsearch\Model\Adapter\Elasticsearch->cleanIndex()
+#13 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/IndexStructure.php(70): Magento\Elasticsearch\Model\Indexer\IndexStructure->delete()
+#14 /var/www/magento2/vendor/magento/module-elasticsearch/Model/Indexer/IndexerHandler.php(231): Magento\CatalogSearch\Model\Indexer\IndexStructure->delete()
+#15 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(176): Magento\Elasticsearch\Model\Indexer\IndexerHandler->cleanIndex()
+#16 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(253): Magento\CatalogSearch\Model\Indexer\Fulltext->executeByDimensions()
+#17 [internal function]: Magento\CatalogSearch\Model\Indexer\Fulltext->Magento\CatalogSearch\Model\Indexer\{closure}()
+#18 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(97): call_user_func()
+#19 /var/www/magento2/vendor/magento/module-indexer/Model/ProcessManager.php(84): Magento\Indexer\Model\ProcessManager->simpleThreadExecute()
+#20 /var/www/magento2/vendor/magento/module-catalog-search/Model/Indexer/Fulltext.php(256): Magento\Indexer\Model\ProcessManager->execute()
+#21 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\CatalogSearch\Model\Indexer\Fulltext->executeFull()
+#22 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callParent()
+#23 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->Magento\Framework\Interception\{closure}()
+#24 /var/www/magento2/generated/code/Magento/CatalogSearch/Model/Indexer/Fulltext/Interceptor.php(23): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->___callPlugins()
+#25 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer.php(455): Magento\CatalogSearch\Model\Indexer\Fulltext\Interceptor->executeFull()
+#26 /var/www/magento2/vendor/magento/module-indexer/Model/Indexer/DependencyDecorator.php(268): Magento\Indexer\Model\Indexer->reindexAll()
+#27 /var/www/magento2/vendor/magento/module-indexer/Model/Processor.php(102): Magento\Indexer\Model\Indexer\DependencyDecorator->reindexAll()
+#28 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Indexer\Model\Processor->reindexAllInvalid()
+#29 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Indexer\Model\Processor\Interceptor->___callParent()
+#30 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Indexer\Model\Processor\Interceptor->Magento\Framework\Interception\{closure}()
+#31 /var/www/magento2/generated/code/Magento/Indexer/Model/Processor/Interceptor.php(23): Magento\Indexer\Model\Processor\Interceptor->___callPlugins()
+#32 /var/www/magento2/vendor/magento/module-indexer/Cron/ReindexAllInvalid.php(31): Magento\Indexer\Model\Processor\Interceptor->reindexAllInvalid()
+#33 [internal function]: Magento\Indexer\Cron\ReindexAllInvalid->execute()
+#34 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(381): call_user_func_array()
+#35 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(904): Magento\Cron\Observer\ProcessCronQueueObserver->_runJob()
+#36 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(865): Magento\Cron\Observer\ProcessCronQueueObserver->tryRunJob()
+#37 /var/www/magento2/vendor/magento/module-cron/Observer/ProcessCronQueueObserver.php(297): Magento\Cron\Observer\ProcessCronQueueObserver->processPendingJobs()
+#38 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(88): Magento\Cron\Observer\ProcessCronQueueObserver->execute()
+#39 /var/www/magento2/vendor/magento/framework/Event/Invoker/InvokerDefault.php(74): Magento\Framework\Event\Invoker\InvokerDefault->_callObserverMethod()
+#40 /var/www/magento2/vendor/magento/framework/Event/Manager.php(65): Magento\Framework\Event\Invoker\InvokerDefault->dispatch()
+#41 /var/www/magento2/generated/code/Magento/Framework/Event/Manager/Proxy.php(105): Magento\Framework\Event\Manager->dispatch()
+#42 /var/www/magento2/vendor/magento/framework/App/Cron.php(86): Magento\Framework\Event\Manager\Proxy->dispatch()
+#43 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Magento\Framework\App\Cron->launch()
+#44 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Framework\App\Cron\Interceptor->___callParent()
+#45 /var/www/magento2/vendor/magento/module-application-performance-monitor/Plugin/ApplicationPerformanceMonitor.php(38): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#46 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(135): Magento\ApplicationPerformanceMonitor\Plugin\ApplicationPerformanceMonitor->aroundLaunch()
+#47 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Framework\App\Cron\Interceptor->Magento\Framework\Interception\{closure}()
+#48 /var/www/magento2/generated/code/Magento/Framework/App/Cron/Interceptor.php(23): Magento\Framework\App\Cron\Interceptor->___callPlugins()
+#49 /var/www/magento2/vendor/magento/module-cron/Console/Command/CronCommand.php(140): Magento\Framework\App\Cron\Interceptor->launch()
+#50 /var/www/magento2/vendor/symfony/console/Command/Command.php(326): Magento\Cron\Console\Command\CronCommand->execute()
+#51 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(58): Symfony\Component\Console\Command\Command->run()
+#52 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(138): Magento\Cron\Console\Command\CronCommand\Interceptor->___callParent()
+#53 /var/www/magento2/vendor/magento/framework/Interception/Interceptor.php(153): Magento\Cron\Console\Command\CronCommand\Interceptor->Magento\Framework\Interception\{closure}()
+#54 /var/www/magento2/generated/code/Magento/Cron/Console/Command/CronCommand/Interceptor.php(23): Magento\Cron\Console\Command\CronCommand\Interceptor->___callPlugins()
+#55 /var/www/magento2/vendor/symfony/console/Application.php(1078): Magento\Cron\Console\Command\CronCommand\Interceptor->run()
+#56 /var/www/magento2/vendor/symfony/console/Application.php(324): Symfony\Component\Console\Application->doRunCommand()
+#57 /var/www/magento2/vendor/magento/framework/Console/Cli.php(118): Symfony\Component\Console\Application->doRun()
+#58 /var/www/magento2/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun()
+#59 /var/www/magento2/bin/magento(23): Symfony\Component\Console\Application->run()
+#60 {main} [] []
+[2025-07-21T10:04:08.685902+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 10:02:00 [] []
+[2025-07-21T10:04:08.703214+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-07-21T10:04:08.814529+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":0.11125493049622,"count":1,"realmem":2097152,"emalloc":2992240,"realmem_start":201850880,"emalloc_start":199255512} [] []
+[2025-07-23T12:28:43.818545+00:00] main.INFO: 0 cron jobs were cleaned [] []
+[2025-07-23T12:28:44.099835+00:00] main.INFO: 70 cron jobs were cleaned [] []
+[2025-07-23T12:28:50.042060+00:00] main.INFO: 3 cron jobs were cleaned [] []
+[2025-07-23T12:28:50.188699+00:00] main.INFO: 5 cron jobs were cleaned [] []
+[2025-07-23T12:28:50.219741+00:00] main.INFO: 45 cron jobs were cleaned [] []
+[2025-07-23T12:28:50.233459+00:00] main.INFO: 150 cron jobs were cleaned [] []
+[2025-07-23T12:28:50.485332+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:50.529705+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:50.556079+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:50.673559+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is run [] []
+[2025-07-23T12:28:51.211489+00:00] main.INFO: Cron Job consumers_runner is run [] []
+[2025-07-23T12:28:51.372268+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:51.388836+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:51.408039+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:51.431834+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:51.459822+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:51.499265+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:51.537280+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:51.549940+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:51.566507+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:51.579708+00:00] main.INFO: Cron Job consumers_runner is successfully finished. Statistics: {"sum":0.36867785453796,"count":1,"realmem":0,"emalloc":186104,"realmem_start":199753728,"emalloc_start":187330928} [] []
+[2025-07-23T12:28:51.581093+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:51.596441+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:51.613246+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:51.628566+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:51.648784+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:51.662370+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:51.680248+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:51.696851+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:51.710833+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:51.730062+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:51.759015+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:51.777091+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:51.787694+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:51.802544+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:51.819927+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:51.834394+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is run [] []
+[2025-07-23T12:28:51.840210+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:51.856459+00:00] main.INFO: Cron Job submit_payment_services_order_production_feed is successfully finished. Statistics: {"sum":0.022527933120728,"count":1,"realmem":0,"emalloc":167336,"realmem_start":199753728,"emalloc_start":186600656} [] []
+[2025-07-23T12:28:51.859431+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:51.876752+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:51.908374+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:51.942112+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:51.957252+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is run [] []
+[2025-07-23T12:28:51.958073+00:00] main.INFO: Cron Job submit_payment_services_order_sandbox_feed is successfully finished. Statistics: {"sum":0.0007779598236084,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186768768} [] []
+[2025-07-23T12:28:51.979076+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:52.006645+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:52.049872+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:52.098675+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:52.101895+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is run [] []
+[2025-07-23T12:28:52.102722+00:00] main.INFO: Cron Job submit_payment_services_order_status_production_feed is successfully finished. Statistics: {"sum":0.00078105926513672,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186770280} [] []
+[2025-07-23T12:28:52.145712+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:52.289738+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:52.412812+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:52.450203+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is run [] []
+[2025-07-23T12:28:52.450967+00:00] main.INFO: Cron Job submit_payment_services_order_status_sandbox_feed is successfully finished. Statistics: {"sum":0.00073504447937012,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186771680} [] []
+[2025-07-23T12:28:52.453061+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:52.664055+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:52.780745+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:52.829226+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:52.832455+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is run [] []
+[2025-07-23T12:28:52.850199+00:00] main.INFO: Cron Job submit_payment_services_store_production_feed is successfully finished. Statistics: {"sum":0.017731189727783,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186773192} [] []
+[2025-07-23T12:28:53.006143+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:53.070721+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:53.117639+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:53.123830+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is run [] []
+[2025-07-23T12:28:53.125852+00:00] main.INFO: Cron Job submit_payment_services_store_sandbox_feed is successfully finished. Statistics: {"sum":0.0019350051879883,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":186774592} [] []
+[2025-07-23T12:28:53.149665+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:53.177644+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:53.207854+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:53.231475+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:53.252687+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:53.298510+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:53.341139+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:53.374368+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:53.395836+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:53.421756+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:53.446077+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:53.466737+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:53.508380+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:53.566033+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:53.594770+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:53.621602+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:53.650541+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:53.675393+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:53.802668+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:53.864518+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:53.900741+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:53.938108+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:53.963812+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:54.030480+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:54.179279+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:54.245666+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:54.309988+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:54.340527+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:54.373146+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:54.449554+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:54.505760+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:54.550797+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:54.575166+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:54.593143+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:54.618819+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:54.665232+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:54.695201+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:54.711738+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:54.736476+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:54.760007+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:54.783806+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:54.814447+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:54.913707+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:54.938274+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:54.960689+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:55.092111+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:55.199431+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:55.218259+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:55.254979+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:55.466183+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:55.547236+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:55.586512+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:55.610729+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:55.818339+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:56.088427+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:56.236995+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:56.285772+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:56.313251+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:56.340875+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:56.361101+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:56.387134+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:56.409291+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:56.433699+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:56.484552+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:56.517603+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:56.658891+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:56.719987+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:56.750057+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:56.829852+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:56.876173+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:56.947005+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:56.993410+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:57.059975+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:57.089539+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:57.117992+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:57.152037+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:57.176792+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:57.252605+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:57.345088+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:57.365652+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:57.419731+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:57.441318+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:57.463554+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:57.491088+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:57.527783+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:57.555656+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:57.578051+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:57.603500+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:57.624084+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:57.657637+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:57.683222+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:57.704621+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:57.725558+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:57.749411+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:57.784509+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:57.860225+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:57.901657+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:57.987125+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:58.045124+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:58.073632+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:58.190379+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:58.252286+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:58.298451+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:58.353119+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:58.379658+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:58.407541+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:58.430252+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:58.472304+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:58.539964+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:58.585458+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:58.616426+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:58.666810+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:58.738125+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:58.772080+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:58.798255+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:58.832607+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:58.863284+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:58.900524+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:58.929019+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:58.949422+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:58.970403+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:58.990648+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:59.010280+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:59.027434+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:59.042422+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:59.065021+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:59.081845+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:59.112268+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:59.134677+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:59.159413+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:59.180629+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:59.211795+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:59.241118+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:59.265936+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:59.281738+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:59.305503+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:59.335008+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:59.352962+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:59.415761+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:59.442247+00:00] main.INFO: Cron Job captcha_delete_expired_images is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:59.483295+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:59.506487+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:59.522691+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:59.545328+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:59.568032+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:28:59.584915+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:59.605870+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:28:59.629925+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:59.647636+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:28:59.673234+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:59.694089+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:28:59.710187+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:59.724419+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:28:59.745806+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:59.758929+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:28:59.775743+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:59.790491+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:28:59.808153+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:28:59.827083+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:28:59.843060+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:28:59.861439+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:28:59.892835+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:28:59.912704+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:28:59.928299+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:28:59.942583+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:28:59.963262+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:28:59.980711+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:29:00.002592+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:29:00.028502+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:29:00.063626+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:29:00.095203+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:29:00.123331+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:29:00.155612+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:29:00.187042+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:29:00.234998+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:29:00.251138+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:29:00.271143+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:29:00.297860+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:29:00.425796+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:29:00.532963+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:29:00.576383+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:03:00 [] []
+[2025-07-23T12:29:00.695756+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:29:00.739036+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:29:00.764825+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:29:00.786384+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:29:00.811361+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:08:00 [] []
+[2025-07-23T12:29:00.922742+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:09:00 [] []
+[2025-07-23T12:29:00.954385+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:10:00 [] []
+[2025-07-23T12:29:00.994856+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:11:00 [] []
+[2025-07-23T12:29:01.014442+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:12:00 [] []
+[2025-07-23T12:29:01.047337+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:13:00 [] []
+[2025-07-23T12:29:01.090989+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:14:00 [] []
+[2025-07-23T12:29:01.138406+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:15:00 [] []
+[2025-07-23T12:29:01.173306+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:16:00 [] []
+[2025-07-23T12:29:01.228583+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:17:00 [] []
+[2025-07-23T12:29:01.248302+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:18:00 [] []
+[2025-07-23T12:29:01.265095+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.308139+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.374147+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:01.433869+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.476112+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.513244+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:01.554288+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.570099+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.592277+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:01.608649+00:00] main.INFO: Cron Job catalog_product_attribute_value_synchronize is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.625583+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.645027+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.665483+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:01.755762+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.849310+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.890029+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:01.920618+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:01.936496+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:01.982966+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.010382+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.025619+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.055339+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.092165+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.112980+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.151776+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.169513+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.183879+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.208096+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.226147+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.250643+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.288662+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.314609+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.348354+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.375813+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.398641+00:00] main.INFO: Cron Job newsletter_send_all is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.420491+00:00] main.INFO: Cron Job captcha_delete_expired_images is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.442134+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.464740+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.481847+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.499867+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.522688+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.550558+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.574938+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.603200+00:00] main.INFO: Cron Job bulk_mark_incomplete_operations_as_failed is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.624823+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:19:00 [] []
+[2025-07-23T12:29:02.640579+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:20:00 [] []
+[2025-07-23T12:29:02.665959+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:21:00 [] []
+[2025-07-23T12:29:02.681138+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.700563+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:02.720811+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.741901+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:02.767226+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.785332+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:02.844493+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.868113+00:00] main.INFO: Cron Job sales_grid_order_async_insert is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:02.887033+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.918906+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:02.936034+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:02.981180+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.011654+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.033915+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.054073+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.089024+00:00] main.INFO: Cron Job sales_send_order_emails is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.110586+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.135235+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.154659+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.205653+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.325987+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.409466+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.532704+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.602628+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.774342+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.811584+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.847983+00:00] main.INFO: Cron Job bulk_cleanup is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:03.884505+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:22:00 [] []
+[2025-07-23T12:29:03.934402+00:00] main.INFO: Cron Job arun_helloworld_cronjob is missed at 2025-07-21 10:23:00 [] []
+[2025-07-23T12:29:04.025403+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is run [] []
+[2025-07-23T12:29:04.090718+00:00] main.INFO: Cron Job outdated_authentication_failures_cleanup is successfully finished. Statistics: {"sum":0.066325902938843,"count":1,"realmem":0,"emalloc":8528,"realmem_start":199753728,"emalloc_start":186977776} [] []
+[2025-07-23T12:29:04.205793+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is run [] []
+[2025-07-23T12:29:04.583001+00:00] main.INFO: Cron Job catalog_product_outdated_price_values_cleanup is successfully finished. Statistics: {"sum":0.37705707550049,"count":1,"realmem":0,"emalloc":7028048,"realmem_start":199753728,"emalloc_start":187076624} [] []
+[2025-07-23T12:29:04.770881+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is run [] []
+[2025-07-23T12:29:04.798131+00:00] main.INFO: Cron Job catalog_product_frontend_actions_flush is successfully finished. Statistics: {"sum":0.027143001556396,"count":1,"realmem":0,"emalloc":1448,"realmem_start":199753728,"emalloc_start":194128824} [] []
+[2025-07-23T12:29:04.918862+00:00] main.INFO: Cron Job sales_grid_order_async_insert is run [] []
+[2025-07-23T12:29:04.919505+00:00] main.INFO: Cron Job sales_grid_order_async_insert is successfully finished. Statistics: {"sum":0.00063586235046387,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":194232632} [] []
+[2025-07-23T12:29:05.073377+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is run [] []
+[2025-07-23T12:29:05.080105+00:00] main.INFO: Cron Job sales_grid_order_invoice_async_insert is successfully finished. Statistics: {"sum":0.0062589645385742,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":194237128} [] []
+[2025-07-23T12:29:05.142852+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is run [] []
+[2025-07-23T12:29:05.143403+00:00] main.INFO: Cron Job sales_grid_order_shipment_async_insert is successfully finished. Statistics: {"sum":0.00053191184997559,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":194240776} [] []
+[2025-07-23T12:29:05.222943+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is run [] []
+[2025-07-23T12:29:05.223513+00:00] main.INFO: Cron Job sales_grid_order_creditmemo_async_insert is successfully finished. Statistics: {"sum":0.00063109397888184,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":194244552} [] []
+[2025-07-23T12:29:05.470673+00:00] main.INFO: Cron Job sales_send_order_emails is run [] []
+[2025-07-23T12:29:05.471226+00:00] main.INFO: Cron Job sales_send_order_emails is successfully finished. Statistics: {"sum":0.00053715705871582,"count":1,"realmem":0,"emalloc":1040,"realmem_start":199753728,"emalloc_start":196255344} [] []
+[2025-07-23T12:29:05.568858+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is run [] []
+[2025-07-23T12:29:05.569416+00:00] main.INFO: Cron Job sales_send_order_invoice_emails is successfully finished. Statistics: {"sum":0.00054502487182617,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196677192} [] []
+[2025-07-23T12:29:05.689645+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is run [] []
+[2025-07-23T12:29:05.691845+00:00] main.INFO: Cron Job sales_send_order_shipment_emails is successfully finished. Statistics: {"sum":0.0021600723266602,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":196894088} [] []
+[2025-07-23T12:29:05.777721+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is run [] []
+[2025-07-23T12:29:05.778286+00:00] main.INFO: Cron Job sales_send_order_creditmemo_emails is successfully finished. Statistics: {"sum":0.00054097175598145,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":197277880} [] []
+[2025-07-23T12:29:05.884715+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is run [] []
+[2025-07-23T12:29:05.885441+00:00] main.INFO: Cron Job inventory_in_store_pickup_sales_send_order_notified_emails is successfully finished. Statistics: {"sum":0.00069403648376465,"count":1,"realmem":0,"emalloc":1072,"realmem_start":199753728,"emalloc_start":197286512} [] []
+[2025-07-23T12:29:06.095188+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is run [] []
+[2025-07-23T12:29:06.096201+00:00] main.INFO: Cron Job magento_newrelicreporting_cron is successfully finished. Statistics: {"sum":0.00095009803771973,"count":1,"realmem":0,"emalloc":1008,"realmem_start":199753728,"emalloc_start":198252216} [] []
+[2025-07-23T12:29:06.153162+00:00] main.INFO: Cron Job bulk_cleanup is run [] []
+[2025-07-23T12:29:06.163234+00:00] main.INFO: Cron Job bulk_cleanup is successfully finished. Statistics: {"sum":0.010067939758301,"count":1,"realmem":0,"emalloc":1608,"realmem_start":199753728,"emalloc_start":198258560} [] []
+[2025-07-23T12:29:06.262327+00:00] main.INFO: Cron Job arun_helloworld_cronjob is run [] []
+[2025-07-23T12:29:06.266562+00:00] main.INFO: Cron Job arun_helloworld_cronjob is successfully finished. Statistics: {"sum":0.0041728019714355,"count":1,"realmem":0,"emalloc":12840,"realmem_start":199753728,"emalloc_start":198262648} [] []
+[2025-07-23T12:29:15.361801+00:00] main.INFO: Cron Job indexer_reindex_all_invalid is successfully finished. Statistics: {"sum":24.690174102783,"count":1,"realmem":8388608,"emalloc":20727904,"realmem_start":199753728,"emalloc_start":185842448} [] []
+[2025-07-23T12:29:15.395392+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 10:04:00 [] []
+[2025-07-23T12:29:15.425531+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 10:05:00 [] []
+[2025-07-23T12:29:15.447408+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 10:06:00 [] []
+[2025-07-23T12:29:15.461042+00:00] main.INFO: Cron Job indexer_update_all_views is missed at 2025-07-21 10:07:00 [] []
+[2025-07-23T12:29:15.501822+00:00] main.INFO: Cron Job indexer_update_all_views is run [] []
+[2025-07-23T12:29:15.834626+00:00] main.INFO: Cron Job indexer_update_all_views is successfully finished. Statistics: {"sum":0.33276391029358,"count":1,"realmem":2097152,"emalloc":1846568,"realmem_start":208142336,"emalloc_start":206575320} [] []

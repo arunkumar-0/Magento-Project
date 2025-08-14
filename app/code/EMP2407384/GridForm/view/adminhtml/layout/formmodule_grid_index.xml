@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/email_templates.xsd">
+        <body>
+            <referenceContainer name="content">
+            <uiComponent name="formmodule_grid_listing"/>
+            </referenceContainer>
+        </body>
+</page>

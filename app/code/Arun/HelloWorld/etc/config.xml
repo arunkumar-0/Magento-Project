@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <helloworld>
+            <general>
+                <enable>1</enable>
+                <display_text>Hello World</display_text>
+            </general>
+        </helloworld>
+        <payment>
+            <custompayment>
+                <payment_action>capture</payment_action>
+                <model>Arun\HelloWorld\Model\PaymentMethod\PaymentMethod</model> 
+                <active>1</active>
+                <title>Custom Payment</title>
+                <order_status>processing</order_status>
+            </custompayment>
+        </payment>
+
+        <carriers>
+            <simpleshipping>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Arun\HelloWorld\Model\Carrier\CustomShipping</model>
+                <name>Custom Shipping </name>
+                <price>10.00</price>
+                <title>Custom Shipping </title>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+                <handling_type>F</handling_type>
+            </simpleshipping>
+        </carriers>
+ 
+    </default>
+</config>
